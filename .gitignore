@@ -1,0 +1,19 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Personal files
+*.docx
+resume_content.txt
+
+# Scripts and temporary files
+optimize_images.py
+analyzer.html
+/tmp/
+
+# Gemni system files
+.gemini/
+
+# Raw source material (originals, CV, unedited video)
+new resources/
+reference.png

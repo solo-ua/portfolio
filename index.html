@@ -1,28 +1,342 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8" />
-  <link rel="icon" type="image/png" href="/portfolio/favicon.png" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="color-scheme" content="light dark" />
-  
-  <!-- SEO & Brand Meta Tags -->
-  <title>Mariia Khiershi — Developer & Designer</title>
-  <meta name="description" content="Dual portfolio of Mariia Khiershi, B.Sc. Computer Science graduate, Full-Stack Developer, and Creative Visual Designer & 3D Artist." />
-  <meta name="keywords" content="Mariia Khiershi, Software Engineer, Full-Stack Developer, Graphic Designer, 3D Artist, Portfolio, Blender, React" />
-  <meta name="author" content="Mariia Khiershi" />
-  
-  <!-- Google Fonts: Cormorant Garamond, Inter, and Fira Code -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Fira+Code:wght@300;400;500&family=Inter:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="/portfolio/assets/index-DvgocpVg.js"></script>
-  <link rel="stylesheet" crossorigin href="/portfolio/assets/index-CD6Im3uk.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mariia Khiershi | Art, development, business</title>
+  <meta name="description" content="Portfolio of Mariia Khiershi: art and design, AI and full-stack development, and business operations, behind a real-time black hole.">
+  <meta name="theme-color" content="#050302">
+  <meta property="og:title" content="Mariia Khiershi">
+  <meta property="og:description" content="Art and design, development, and business operations.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23050302'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23f0dccb' stroke-width='3'/%3E%3Cpath d='M2 21 30 11' stroke='%23c9784f' stroke-width='2.5'/%3E%3C/svg%3E">
+  <link rel="preload" as="image" href="media/horizon.webp" fetchpriority="high">
+  <link rel="preload" as="font" type="font/woff2" href="fonts/cascadia.woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function (h) {
+      h.classList.add('js');
+      var seen = false;
+      try { seen = sessionStorage.getItem('fell') === '1'; } catch (e) {}
+      if (/^#(art|development|business|automation)$/.test(location.hash)) h.classList.add('in-view');
+      else if (!seen && !matchMedia('(prefers-reduced-motion: reduce)').matches) h.classList.add('intro');
+    })(document.documentElement);
+  </script>
+  <script src="singularity.js" defer></script>
+  <script src="stars.js" defer></script>
+  <script src="script.js" defer></script>
 </head>
-
 <body>
-  <div id="root"></div>
-</body>
+  <div class="space" aria-hidden="true"><canvas id="hole"></canvas><canvas id="stars"></canvas></div>
+  <div class="flash" aria-hidden="true"></div>
+  <div class="grade" aria-hidden="true"></div>
+  <div class="lens" aria-hidden="true"><svg viewBox="0 0 97 97" fill="none" stroke="#fff"><path d="M48.5 24v13M48.5 60v13M24 48.5h13M60 48.5h13"/></svg></div>
+  <div class="sight" aria-hidden="true"></div>
 
+  <div class="prelude">
+    <p>Mariia Khiershi</p>
+    <button type="button" id="begin">click anywhere to begin</button>
+    <button type="button" class="btn" id="skip">Skip intro</button>
+  </div>
+
+  <div id="page">
+    <header class="bar">
+      <a class="name" href="#top">Mariia Khiershi</a>
+      <nav aria-label="Main">
+        <a href="#top">Back to start</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="arrival" id="top">
+        <h1 id="quote">Beyond your horizon lies the beginning of what I&rsquo;ve already built</h1>
+        <div class="paths">
+          <a class="btn" href="#art">View art &amp; design</a>
+          <a class="btn" href="#development">View development</a>
+          <a class="btn" href="#business">View business &amp; operations</a>
+        </div>
+      </section>
+
+      <section class="chapter" id="art">
+        <div class="glass summary">
+          <h2>Art &amp; design</h2>
+          <p>I design products, brands and prints, and I paint and sculpt the worlds around them.</p>
+          <dl class="numbers">
+            <div><dt>5+ years</dt><dd>digital illustration</dd></div>
+            <div><dt>2+ years</dt><dd>3D modeling</dd></div>
+            <div><dt>50+</dt><dd>shirt graphics delivered</dd></div>
+          </dl>
+        </div>
+        <div class="marquee" role="group" aria-label="Skills"><ul><li>Figma</li><li>UI/UX design</li><li>Branding</li><li>Graphic design</li><li>Digital illustration</li><li>Blender</li><li>Adobe Substance Painter</li><li>3D modeling &amp; texturing</li></ul></div>
+        <div class="roles">
+          <article class="glass role">
+            <h3>Clothing brand print designer</h3>
+            <p class="where">Upwork, Portugal (remote). Apr 2024 to Jun 2025</p>
+            <p>The brand&rsquo;s only designer for 14 months: 50+ apparel graphics, the logo and full identity, print-ready files, and 2D and 3D mockups.</p>
+          </article>
+          <article class="glass role">
+            <h3>Lead product designer</h3>
+            <p class="where">Refren. Sep 2026 to present</p>
+            <p>The logo, illustrations, posts and product interface for an AI workspace I co-founded.</p>
+          </article>
+          <article class="glass role">
+            <h3>Content, product and UI designer</h3>
+            <p class="where">XRWorkout, New York (remote). Apr 2025 to present</p>
+            <p>Weekly content releases shipped on schedule, plus marketing, product and UI design for VR fitness.</p>
+          </article>
+        </div>
+        <div class="window glass">
+          <div class="tabs" role="tablist" aria-label="Portfolio">
+            <button type="button" role="tab" id="tab-illustrations" aria-controls="pane-illustrations">Illustrations</button>
+            <button type="button" role="tab" id="tab-posts" aria-controls="pane-posts">Posts</button>
+            <button type="button" role="tab" id="tab-logos" aria-controls="pane-logos">Logos</button>
+            <button type="button" role="tab" id="tab-3d" aria-controls="pane-3d">3D</button>
+            <button type="button" role="tab" id="tab-mockups" aria-controls="pane-mockups">Mockups</button>
+          </div>
+          <div class="pane" role="tabpanel" id="pane-illustrations" aria-labelledby="tab-illustrations" tabindex="0">
+            <div class="gallery">
+              <a href="media/full/scythe.webp" style="--r:1.593"><img src="media/thumb/scythe.webp" width="701" height="440" alt="Silver-haired figure with a scythe, fan art" loading="lazy" decoding="async"></a>
+              <a href="media/full/knight.webp" style="--r:1.600"><img src="media/thumb/knight.webp" width="704" height="440" alt="Knight in a field of red flowers" loading="lazy" decoding="async"></a>
+              <a href="media/full/leviathan.webp" style="--r:1.852"><img src="media/thumb/leviathan.webp" width="815" height="440" alt="Leviathan over a drowned city" loading="lazy" decoding="async"></a>
+              <a href="media/full/orbs.webp" style="--r:0.714"><img src="media/thumb/orbs.webp" width="314" height="440" alt="Figure among glowing orbs, fan art" loading="lazy" decoding="async"></a>
+              <a href="media/full/skull.webp" style="--r:1.416"><img src="media/thumb/skull.webp" width="623" height="440" alt="Horned skull" loading="lazy" decoding="async"></a>
+              <a href="media/full/aurora.webp" style="--r:0.752"><img src="media/thumb/aurora.webp" width="331" height="440" alt="Dancer in an aurora, fan art" loading="lazy" decoding="async"></a>
+              <a href="media/full/roses.webp" style="--r:0.977"><img src="media/thumb/roses.webp" width="430" height="440" alt="Pale figure in red flowers" loading="lazy" decoding="async"></a>
+              <a href="media/full/gate.webp" style="--r:1.400"><img src="media/thumb/gate.webp" width="616" height="440" alt="Demon behind a beam of light" loading="lazy" decoding="async"></a>
+              <a href="media/full/flame.webp" style="--r:1.248"><img src="media/thumb/flame.webp" width="549" height="440" alt="White-haired figure in flame, fan art" loading="lazy" decoding="async"></a>
+              <a href="media/full/serpent.webp" style="--r:0.543"><img src="media/thumb/serpent.webp" width="239" height="440" alt="Seated figure in blue and red" loading="lazy" decoding="async"></a>
+              <a href="media/full/anatomy.webp" style="--r:1.000"><img src="media/thumb/anatomy.webp" width="440" height="440" alt="Surreal anatomy study" loading="lazy" decoding="async"></a>
+              <a href="media/full/profile.webp" style="--r:1.386"><img src="media/thumb/profile.webp" width="610" height="440" alt="Profile portrait in cold light" loading="lazy" decoding="async"></a>
+              <a href="media/full/gentleman.webp" style="--r:0.848"><img src="media/thumb/gentleman.webp" width="373" height="440" alt="Portrait of a man in glasses" loading="lazy" decoding="async"></a>
+              <a href="media/full/hat.webp" style="--r:0.645"><img src="media/thumb/hat.webp" width="284" height="440" alt="Portrait with white hat and flowers" loading="lazy" decoding="async"></a>
+            </div>
+          </div>
+          <div class="pane" role="tabpanel" id="pane-posts" aria-labelledby="tab-posts" tabindex="0">
+            <h4>Playa AI</h4>
+            <div class="gallery">
+              <a href="media/full/molt.webp" style="--r:1.000"><img src="media/thumb/molt.webp" width="440" height="440" alt="Moltstermind, event visual" loading="lazy" decoding="async"></a>
+              <a href="media/full/ageofai.webp" style="--r:1.500"><img src="media/thumb/ageofai.webp" width="660" height="440" alt="Being Human in the Age of AI, event visual" loading="lazy" decoding="async"></a>
+              <a href="media/full/playa.webp" style="--r:1.000"><img src="media/thumb/playa.webp" width="440" height="440" alt="Playa AI Burn debrief, event visual" loading="lazy" decoding="async"></a>
+            </div>
+            <h4>XRWorkout</h4>
+            <div class="gallery">
+              <a href="media/full/xr1.webp" style="--r:0.830"><img src="media/thumb/xr1.webp" width="365" height="440" alt="XRWorkout post, One idea" loading="lazy" decoding="async"></a>
+              <a href="media/full/xr2.webp" style="--r:0.830"><img src="media/thumb/xr2.webp" width="365" height="440" alt="XRWorkout post, Personalized" loading="lazy" decoding="async"></a>
+              <a href="media/full/xr3.webp" style="--r:0.830"><img src="media/thumb/xr3.webp" width="365" height="440" alt="XRWorkout post, Prompt it" loading="lazy" decoding="async"></a>
+              <a href="media/full/xr4.webp" style="--r:0.830"><img src="media/thumb/xr4.webp" width="365" height="440" alt="XRWorkout post, Your vibe" loading="lazy" decoding="async"></a>
+              <a href="media/full/xr5.webp" style="--r:0.830"><img src="media/thumb/xr5.webp" width="365" height="440" alt="XRWorkout post, Shape the motion" loading="lazy" decoding="async"></a>
+              <a href="media/full/xr6.webp" style="--r:0.830"><img src="media/thumb/xr6.webp" width="365" height="440" alt="XRWorkout post, Full body workout" loading="lazy" decoding="async"></a>
+              <a href="media/full/xrhiring.webp" style="--r:0.666"><img src="media/thumb/xrhiring.webp" width="293" height="440" alt="XRWorkout intern hiring post" loading="lazy" decoding="async"></a>
+              <a href="media/full/xrplans.webp" style="--r:1.777"><img src="media/thumb/xrplans.webp" width="782" height="440" alt="XRWorkout pricing screen" loading="lazy" decoding="async"></a>
+            </div>
+            <h4>Refren</h4>
+            <div class="gallery">
+              <a href="media/full/refren-poster.webp" style="--r:0.800"><img src="media/thumb/refren-poster.webp" width="352" height="440" alt="Refren beta tester post" loading="lazy" decoding="async"></a>
+              <a href="media/full/refren-tutor.webp" style="--r:1.500"><img src="media/thumb/refren-tutor.webp" width="660" height="440" alt="Refren illustration, tutor at work" loading="lazy" decoding="async"></a>
+              <a href="media/full/refren-hello.webp" style="--r:1.500"><img src="media/thumb/refren-hello.webp" width="660" height="440" alt="Refren illustration, tutor holding a card" loading="lazy" decoding="async"></a>
+              <a href="media/full/refren-steps.webp" style="--r:1.500"><img src="media/thumb/refren-steps.webp" width="660" height="440" alt="Refren illustration, from lesson to homework" loading="lazy" decoding="async"></a>
+              <a href="media/full/refren-tools.webp" style="--r:1.500"><img src="media/thumb/refren-tools.webp" width="660" height="440" alt="Refren illustration, lesson tools" loading="lazy" decoding="async"></a>
+              <a href="media/full/refren-growth.webp" style="--r:1.500"><img src="media/thumb/refren-growth.webp" width="660" height="440" alt="Refren illustration, time, files and progress" loading="lazy" decoding="async"></a>
+              <a href="media/full/refren-control.webp" style="--r:1.500"><img src="media/thumb/refren-control.webp" width="660" height="440" alt="Refren illustration, tutor reviewing on a laptop" loading="lazy" decoding="async"></a>
+            </div>
+          </div>
+          <div class="pane" role="tabpanel" id="pane-logos" aria-labelledby="tab-logos" tabindex="0">
+            <div class="gallery">
+              <a href="media/full/saltbutter.webp" style="--r:1.000"><img src="media/thumb/saltbutter.webp" width="440" height="440" alt="Salt &amp; Butter logo" loading="lazy" decoding="async"></a>
+              <a href="media/full/refren-logo.webp" style="--r:1.000"><img src="media/thumb/refren-logo.webp" width="440" height="440" alt="Refren logo" loading="lazy" decoding="async"></a>
+              <a href="media/full/spectabilis.webp" style="--r:1.000"><img src="media/thumb/spectabilis.webp" width="440" height="440" alt="Spectabilis logo" loading="lazy" decoding="async"></a>
+              <a href="media/full/blogo.webp" style="--r:1.000"><img src="media/thumb/blogo.webp" width="440" height="440" alt="Gradient B logo" loading="lazy" decoding="async"></a>
+            </div>
+          </div>
+          <div class="pane" role="tabpanel" id="pane-3d" aria-labelledby="tab-3d" tabindex="0">
+            <div class="gallery">
+              <a href="media/full/blackhole.webp" style="--r:1.777"><img src="media/thumb/blackhole.webp" width="782" height="440" alt="Black hole, Blender render" loading="lazy" decoding="async"></a>
+              <a href="media/full/guitar.webp" style="--r:1.777"><img src="media/thumb/guitar.webp" width="782" height="440" alt="Electric guitar in a forest stream" loading="lazy" decoding="async"></a>
+              <a href="media/full/lounge.webp" style="--r:1.777"><img src="media/thumb/lounge.webp" width="782" height="440" alt="Neon lounge interior" loading="lazy" decoding="async"></a>
+              <a href="media/full/guitarist.webp" style="--r:0.795"><img src="media/thumb/guitarist.webp" width="350" height="440" alt="Guitarist in a graveyard" loading="lazy" decoding="async"></a>
+              <a href="media/full/horned.webp" style="--r:1.016"><img src="media/thumb/horned.webp" width="447" height="440" alt="Horned character sculpt, portrait" loading="lazy" decoding="async"></a>
+              <a href="media/full/horned-figure.webp" style="--r:1.016"><img src="media/thumb/horned-figure.webp" width="447" height="440" alt="Horned character sculpt, figure" loading="lazy" decoding="async"></a>
+              <a href="media/full/ferns.webp" style="--r:1.777"><img src="media/thumb/ferns.webp" width="782" height="440" alt="Guitar among ferns" loading="lazy" decoding="async"></a>
+              <a href="media/full/studio.webp" style="--r:1.136"><img src="media/thumb/studio.webp" width="500" height="440" alt="Neon music studio" loading="lazy" decoding="async"></a>
+              <a href="media/full/birthday.webp" style="--r:0.745"><img src="media/thumb/birthday.webp" width="328" height="440" alt="Two characters with a birthday cake" loading="lazy" decoding="async"></a>
+              <a href="media/full/window.webp" style="--r:0.666"><img src="media/thumb/window.webp" width="293" height="440" alt="Desk by an arched window" loading="lazy" decoding="async"></a>
+            </div>
+          </div>
+          <div class="pane" role="tabpanel" id="pane-mockups" aria-labelledby="tab-mockups" tabindex="0">
+            <div class="gallery">
+              <a href="media/full/saltbutter-mockup.webp" style="--r:1.398"><img src="media/thumb/saltbutter-mockup.webp" width="615" height="440" alt="Salt &amp; Butter packaging mockup" loading="lazy" decoding="async"></a>
+              <a href="media/full/shirt1.webp" style="--r:1.000"><img src="media/thumb/shirt1.webp" width="440" height="440" alt="Shirt mockup 1 of 12, Spectabilis" loading="lazy" decoding="async"></a>
+              <a href="media/full/shirt2.webp" style="--r:1.000"><img src="media/thumb/shirt2.webp" width="440" height="440" alt="Shirt mockup 2 of 12, Spectabilis" loading="lazy" decoding="async"></a>
+              <a href="media/full/shirt3.webp" style="--r:1.000"><img src="media/thumb/shirt3.webp" width="440" height="440" alt="Shirt mockup 3 of 12, Spectabilis" loading="lazy" decoding="async"></a>
+              <a href="media/full/shirt4.webp" style="--r:0.998"><img src="media/thumb/shirt4.webp" width="439" height="440" alt="Shirt mockup 4 of 12, Spectabilis" loading="lazy" decoding="async"></a>
+              <a href="media/full/shirt5.webp" style="--r:1.000"><img src="media/thumb/shirt5.webp" width="440" height="440" alt="Shirt mockup 5 of 12, Spectabilis" loading="lazy" decoding="async"></a>
+              <a href="media/full/shirt6.webp" style="--r:1.000"><img src="media/thumb/shirt6.webp" width="440" height="440" alt="Shirt mockup 6 of 12, Spectabilis" loading="lazy" decoding="async"></a>
+              <a href="media/full/shirt7.webp" style="--r:1.000"><img src="media/thumb/shirt7.webp" width="440" height="440" alt="Shirt mockup 7 of 12, Spectabilis" loading="lazy" decoding="async"></a>
+              <a href="media/full/shirt8.webp" style="--r:1.000"><img src="media/thumb/shirt8.webp" width="440" height="440" alt="Shirt mockup 8 of 12, Spectabilis" loading="lazy" decoding="async"></a>
+              <a href="media/full/shirt9.webp" style="--r:1.000"><img src="media/thumb/shirt9.webp" width="440" height="440" alt="Shirt mockup 9 of 12, Spectabilis" loading="lazy" decoding="async"></a>
+              <a href="media/full/shirt10.webp" style="--r:0.998"><img src="media/thumb/shirt10.webp" width="439" height="440" alt="Shirt mockup 10 of 12, Spectabilis" loading="lazy" decoding="async"></a>
+              <a href="media/full/shirt11.webp" style="--r:1.000"><img src="media/thumb/shirt11.webp" width="440" height="440" alt="Shirt mockup 11 of 12, Spectabilis" loading="lazy" decoding="async"></a>
+              <a href="media/full/shirt12.webp" style="--r:1.000"><img src="media/thumb/shirt12.webp" width="440" height="440" alt="Shirt mockup 12 of 12, Spectabilis" loading="lazy" decoding="async"></a>
+              <a href="media/full/shirtshop.webp" style="--r:0.959"><img src="media/thumb/shirtshop.webp" width="422" height="440" alt="Shirt shop homepage design" loading="lazy" decoding="async"></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="development">
+        <div class="glass summary">
+          <h2>Development</h2>
+          <p>Full-stack developer with a computer science degree. I build AI agents, automations and complete products, from database to interface.</p>
+        </div>
+        <div class="marquee" role="group" aria-label="Skills"><ul><li>React</li><li>Redux</li><li>Node.js</li><li>Flutter</li><li>Java</li><li>PHP</li><li>MySQL</li><li>REST APIs</li><li>Socket.IO</li><li>Cloudflare</li><li>Git/GitHub</li><li>Workflow automation</li></ul></div>
+        <div class="roles">
+          <article class="glass role">
+            <h3>Co-founder &amp; CTO</h3>
+            <p class="where">Refren. Sep 2026 to present</p>
+            <p>Built the whole product: web app, AI pipeline, Telegram bot and local encrypted storage.</p>
+          </article>
+          <article class="glass role">
+            <h3>AI automation</h3>
+            <p class="where">XRWorkout, New York (remote). Apr 2025 to present</p>
+            <p>AI agents and workflow tools for a startup team and its CEO.</p>
+          </article>
+          <article class="glass role">
+            <h3>Flutter developer, internship</h3>
+            <p class="where">Mercator, Beirut (remote). Apr 2025 to Sep 2025</p>
+            <p>Responsive cross-platform mobile features and data models, from requirements to interface.</p>
+          </article>
+        </div>
+
+        <article class="glass">
+          <h3>AI &amp; automation at XRWorkout</h3>
+          <dl class="agents">
+            <div><dt>Fundraising outreach agent</dt><dd>Improved how the team researches prospects and manages relationships.</dd></div>
+            <div><dt>Influencer outreach tool</dt><dd>An automated workflow for contacting creators.</dd></div>
+            <div><dt>Industry news reports</dt><dd>AI-assisted reporting on what is happening in the industry.</dd></div>
+            <div><dt>Task tracking</dt><dd>Automated follow-up on who is doing what.</dd></div>
+            <div><dt>Token monitoring</dt><dd>Automated tracking of token use.</dd></div>
+            <div><dt>Intern project manager</dt><dd>Tools for managing intern projects.</dd></div>
+          </dl>
+        </article>
+
+        <article class="glass">
+          <div class="copy">
+            <h3>Refren</h3>
+            <p>An AI workspace for private tutors. It turns lesson notes into homework, summaries and flashcards, and remembers each student&rsquo;s progress. Now in beta, launching in February 2027.</p>
+            <p class="stack">React, Node.js, Cloudflare Workers, OpenRouter, Groq/Whisper, Telegram bot</p>
+            <p class="links"><a href="https://app-refren.github.io/" target="_blank" rel="noopener">Visit Refren</a></p>
+          </div>
+          <ol class="flow">
+            <li><b>Capture</b><span>Notes, a transcript, or a live recording</span></li>
+            <li><b>Understand</b><span>Corrections and each student&rsquo;s history</span></li>
+            <li><b>Create</b><span>Homework, a summary, and flashcards</span></li>
+            <li><b>Review</b><span>The tutor edits and approves</span></li>
+            <li><b>Send</b><span>Delivered in Telegram</span></li>
+          </ol>
+          <div class="shots">
+            <a href="media/refren-home.webp"><img src="media/refren-home-s.webp" srcset="media/refren-home-s.webp 720w, media/refren-home.webp 1400w" sizes="360px" width="720" height="244" loading="lazy" decoding="async" alt="Refren home screen"></a>
+            <a href="media/refren-lesson.webp"><img src="media/refren-lesson-s.webp" srcset="media/refren-lesson-s.webp 720w, media/refren-lesson.webp 1400w" sizes="360px" width="720" height="327" loading="lazy" decoding="async" alt="Refren lesson page with an AI summary and corrections"></a>
+          </div>
+        </article>
+
+        <article class="glass">
+          <div class="copy">
+            <h3>Ataraxia</h3>
+            <p>A social productivity app that connects people through the work they do. You walk into multiplayer rooms as a 3D avatar, meet people working on projects like yours, and brainstorm and learn with strangers.</p>
+            <p class="stack">React, Redux, Three.js, Node.js, Socket.IO, MySQL, PHP, Blender, Figma</p>
+            <p class="links">
+              <a href="https://github.com/solo-ua/ataraxia-web-app" target="_blank" rel="noopener">Web app code</a>
+              <a href="https://github.com/solo-ua/ataraxia-api-php" target="_blank" rel="noopener">API code</a>
+              <a href="https://www.figma.com/design/leQTIpK76TYvxWIGhislFI/Ataraxia-UI-Design?node-id=601-9" target="_blank" rel="noopener">Figma design</a>
+            </p>
+          </div>
+          <div class="shots">
+            <a href="media/ataraxia-room.webp"><img src="media/ataraxia-room-s.webp" width="720" height="720" loading="lazy" decoding="async" alt="Ataraxia study room, 3D render"></a>
+            <a href="media/ataraxia-3d.webp"><img src="media/ataraxia-3d-s.webp" width="720" height="342" loading="lazy" decoding="async" alt="Ataraxia study space running in the browser with a radio player"></a>
+            <a href="media/ataraxia-chat.webp"><img src="media/ataraxia-chat-s.webp" width="720" height="342" loading="lazy" decoding="async" alt="Two avatars chatting in an Ataraxia study room"></a>
+            <a href="media/ataraxia-home.webp"><img src="media/ataraxia-home-s.webp" width="720" height="342" loading="lazy" decoding="async" alt="Ataraxia home screen with music player and menu"></a>
+          </div>
+        </article>
+
+          <article class="glass">
+            <div class="copy"><h3>Radio Manager</h3>
+            <p>The admin dashboard for Ataraxia&rsquo;s radio. Admins add, edit and remove stations and their hosts.</p>
+            <p class="stack">React, REST API</p>
+            <p class="links"><a href="https://github.com/solo-ua/ataraxia-admin-radio-managing" target="_blank" rel="noopener">View code</a></p></div>
+            <div class="shots"><a href="media/radio-login.webp"><img src="media/radio-login-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Radio Manager login"></a><a href="media/radio-station.webp"><img src="media/radio-station-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Radio Manager form for adding a station"></a></div>
+          </article>
+      </section>
+
+      <section class="chapter" id="business">
+        <div class="glass summary">
+          <h2>Administration, business &amp; operations</h2>
+          <p>I keep a startup&rsquo;s CEO, team and outreach moving, and I co-founded a startup of my own.</p>
+          <dl class="numbers">
+            <div><dt>~300</dt><dd>creators contacted</dd></div>
+            <div><dt>58</dt><dd>partnerships from that outreach</dd></div>
+            <div><dt>5+</dt><dd>interns recruited and onboarded</dd></div>
+            <div><dt>22</dt><dd>tutors signed up for Refren&rsquo;s beta</dd></div>
+          </dl>
+        </div>
+        <div class="marquee" role="group" aria-label="Skills"><ul><li>AI agents</li><li>Workflow automation</li><li>AI-assisted development with Claude, OpenClaw, Hermes and other LLM tools</li><li>Process optimization</li><li>Recruitment &amp; onboarding</li><li>Executive &amp; meeting support</li><li>Influencer &amp; fundraising outreach</li><li>Team coordination</li></ul></div>
+
+        <article class="glass">
+          <div class="copy">
+            <h3>Executive assistant to the CEO &amp; AI automation</h3>
+            <p class="where">XRWorkout, New York (remote). Apr 2025 to present</p>
+          </div>
+          <dl class="agents">
+            <div><dt>Executive support</dt><dd>The CEO&rsquo;s calendar, meeting prep, and follow-ups across stakeholders.</dd></div>
+            <div><dt>HR &amp; recruitment</dt><dd>Recruited and onboarded 5+ interns, then ran their weekly coordination and task tracking.</dd></div>
+            <div><dt>Influencer marketing</dt><dd>Ran outreach to about 300 creators, which led to 58 partnerships.</dd></div>
+            <div><dt>Fundraising</dt><dd>Built an AI outreach agent that improved prospect research and relationship management.</dd></div>
+            <div><dt>Workflow automation</dt><dd>Built AI-assisted tools for industry news, task tracking, token monitoring and intern projects.</dd></div>
+            <div><dt>Content operations</dt><dd>Shipped weekly XR fitness releases on schedule.</dd></div>
+          </dl>
+        </article>
+
+        <article class="glass">
+          <div class="copy">
+            <h3>Co-founder, Refren</h3>
+            <p class="where">Ukraine (remote). Sep 2026 to present</p>
+            <p>Refren is an AI workspace that turns private tutors&rsquo; lesson notes into homework, summaries and flashcards, and remembers each student&rsquo;s progress.</p>
+            <p class="links"><a href="https://app-refren.github.io/" target="_blank" rel="noopener">Visit Refren</a></p>
+          </div>
+          <dl class="agents">
+            <div><dt>Youthquake by Diia</dt><dd>Selected for the program and through to its final stages.</dd></div>
+            <div><dt>Customer research</dt><dd>Ran 8 tutor interviews. 22 tutors signed up for the beta.</dd></div>
+            <div><dt>Business model</dt><dd>Co-built the pricing, unit economics and pitch deck.</dd></div>
+            <div><dt>Launch</dt><dd>In beta now, ahead of a February 2027 launch.</dd></div>
+          </dl>
+        </article>
+
+        <article class="glass">
+          <h3>How I work</h3>
+          <ul class="traits"><li>Rapid execution</li><li>Quick thinking</li><li>Calm under stress and pressure</li><li>Analytical</li><li>Problem solving</li><li>Team leading</li><li>Ownership</li><li>Fast learning</li><li>Organized</li><li>Adaptable</li><li>Clear communication</li><li>Attention to detail</li></ul>
+          <p class="stack">Languages: Arabic (native), Ukrainian (fluent), English (proficient), Russian (proficient)</p>
+        </article>
+      </section>
+    </main>
+    <footer id="contact">
+      <p class="last">Where your universe ends, my possibilities begin</p>
+      <h2>Mariia Khiershi</h2>
+      <div class="paths">
+        <a class="btn" href="mailto:mariiakhiershi@gmail.com">mariiakhiershi@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/mariia-%D9%8Ekhiershi-4860532a0/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/solo-ua" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </footer>
+  </div>
+
+  <dialog id="viewer" aria-label="Artwork viewer">
+    <img alt="">
+    <div class="viewer-bar">
+      <p></p>
+      <button type="button" data-go="-1">Previous</button>
+      <button type="button" data-go="1">Next</button>
+      <button type="button" data-close>Close</button>
+    </div>
+  </dialog>
+</body>
 </html>
