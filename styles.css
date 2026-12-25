@@ -161,22 +161,23 @@ html:not(.rich) .marquee li { text-shadow: none; }
    opens above it and keeps true colours. */
 .grade { position: fixed; inset: 0; z-index: 4; pointer-events: none; background: radial-gradient(120% 110% at 50% 45%, rgba(2, 7, 11, 0) 52%, rgba(2, 7, 11, .5)), linear-gradient(rgba(36, 104, 128, .085), rgba(36, 104, 128, .03) 45%, rgba(196, 112, 40, .035)); }
 
-/* Cursor: four hairlines that invert what is under them, and a faint red heart.
+/* Cursor: four hairlines that invert what is under them, and a washed-out red glow that inverts too.
    It opens up and dims over anything clickable, and gathers to a point on click. */
 .lens, .sight { position: fixed; top: 0; left: 0; z-index: 9; pointer-events: none; opacity: 0; width: 97px; height: 97px; margin: -48px 0 0 -48px; transform: translate(var(--x, -99px), var(--y, -99px)); }
-.lens { mix-blend-mode: difference; }
+.lens, .sight { mix-blend-mode: difference; }
 .lens svg, .sight::after { transition: transform .35s cubic-bezier(.2, .8, .3, 1), opacity .35s; }
 .lens svg { position: absolute; inset: 0; }
 .lens path { vector-effect: non-scaling-stroke; }
-.sight::after { content: ''; position: absolute; inset: 37px; border-radius: 50%; background: radial-gradient(circle closest-side, rgba(255, 96, 90, .95), rgba(255, 84, 80, .45) 40%, rgba(255, 84, 80, 0)); }
+.sight::after { content: ''; position: absolute; inset: 37px; border-radius: 50%; background: radial-gradient(circle closest-side, rgba(255, 138, 130, .95), rgba(255, 128, 122, .45) 40%, rgba(255, 128, 122, 0)); transform: scale(2.2); opacity: .24; }
 .aim .lens, .aim .sight { opacity: 1; }
 .aim, .aim * { cursor: none !important; }
 .lock .lens svg { transform: rotate(45deg) scale(1.07); }
-.lock .sight::after { transform: scale(2.6); opacity: .3; }
+.lock .sight::after { transform: scale(3); opacity: .18; }
 .press .lens svg { transform: scale(.47); }
-.press .sight::after { transform: scale(.45); opacity: 1; }
+.press .sight::after { transform: scale(.9); opacity: .45; }
 .press .lens svg, .press .sight::after { transition-duration: .1s; }
-html:not(.rich) .lens { mix-blend-mode: normal; filter: drop-shadow(0 0 1px #000); }
+html:not(.rich) :is(.lens, .sight) { mix-blend-mode: normal; }
+html:not(.rich) .lens { filter: drop-shadow(0 0 1px #000); }
 
 /* Viewer */
 #viewer { border: 0; padding: 0; margin: auto; background: none; color: inherit; width: 100vw; height: 100dvh; max-width: none; max-height: none; }
